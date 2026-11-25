@@ -1,0 +1,233 @@
+
+/* ================================
+   JK FASHION - LUXURY FOOTER
+================================ */
+
+.jk-footer {
+  width: 100%;
+  background: #080808;
+  color: #e9e0d2;
+  padding: 70px 8% 25px;
+  font-family: Georgia, serif;
+  box-sizing: border-box;
+}
+
+/* NEWSLETTER */
+
+.jk-footer .footer-newsletter {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto;
+  padding-bottom: 55px;
+}
+
+.jk-footer .footer-eyebrow {
+  color: #c5a46d;
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+
+.jk-footer .footer-newsletter h2 {
+  color: #ead6ad;
+  font-size: clamp(35px, 5vw, 55px);
+  font-weight: 400;
+  margin: 18px 0;
+}
+
+.jk-footer .footer-newsletter p {
+  color: #999;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.jk-footer .footer-subscribe {
+  background: #c5a46d;
+  color: #080808;
+  border: 1px solid #c5a46d;
+  padding: 15px 30px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.jk-footer .footer-subscribe:hover {
+  background: transparent;
+  color: #ead6ad;
+}
+
+/* DIVIDER */
+
+.jk-footer .footer-divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(197, 164, 109, 0.25);
+  margin-bottom: 55px;
+}
+
+/* MAIN FOOTER */
+
+.jk-footer .footer-main {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: 45px;
+  padding-bottom: 55px;
+}
+
+/* BRAND */
+
+.jk-footer .footer-logo {
+  display: inline-block;
+  color: #ead6ad;
+  font-size: 48px;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: -3px;
+}
+
+.jk-footer .footer-logo span {
+  color: #c5a46d;
+}
+
+.jk-footer .footer-brand p {
+  color: #999;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.9;
+  max-width: 230px;
+  margin: 15px 0 25px;
+}
+
+/* SOCIAL ICONS */
+
+.jk-footer .footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.jk-footer .footer-socials a {
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(197, 164, 109, 0.5);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c5a46d;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.jk-footer .footer-socials a:hover {
+  background: #c5a46d;
+  color: #080808;
+  border-color: #c5a46d;
+  transform: translateY(-5px);
+}
+
+/* FOOTER COLUMNS */
+
+.jk-footer .footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.jk-footer .footer-column h3 {
+  color: #ead6ad;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin: 10px 0 12px;
+}
+
+.jk-footer .footer-column a,
+.jk-footer .footer-column button {
+  color: #999;
+  background: transparent;
+  border: none;
+  padding: 0;
+  width: fit-content;
+  text-align: left;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.jk-footer .footer-column a:hover,
+.jk-footer .footer-column button:hover {
+  color: #c5a46d;
+  padding-left: 5px;
+}
+
+/* BOTTOM FOOTER */
+
+.jk-footer .footer-bottom {
+  border-top: 1px solid rgba(197, 164, 109, 0.25);
+  padding-top: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.jk-footer .footer-bottom span,
+.jk-footer .footer-bottom p,
+.jk-footer .footer-bottom a {
+  color: #777;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  margin: 0;
+}
+
+.jk-footer .footer-bottom a:hover {
+  color: #c5a46d;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .jk-footer .footer-main {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 550px) {
+  .jk-footer {
+    padding: 50px 6% 25px;
+  }
+
+  .jk-footer .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 20px;
+  }
+
+  .jk-footer .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .jk-footer .footer-newsletter {
+    padding-bottom: 40px;
+  }
+
+  .jk-footer .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 350px) {
+  .jk-footer .footer-main {
+    grid-template-columns: 1fr;
+  }
+}
